@@ -8,9 +8,9 @@ Fighter has high base Def and HP at...
 * 8 Def
 
 **Weapons**
-* Heavy Type - Battle Axes, War Hammers, Heavy Lances, Broadswords, Etc. - High atk modifier, Always attacks last
-* Medium Type - Axes, Swords, Spears, Etc. - Medium atk modifier
-* Light Type - Daggers, Hatchets, Etc. - Low atk modifier, attacks twice
+* Heavy Type - Axes - High atk modifier, Always attacks last
+* Medium Type - Swords - Medium atk modifier
+* Light Type - Daggers - Low atk modifier, attacks twice
 
 All Melee weapons have a range of 0 (unless otherwise specified)
 
