@@ -39,4 +39,12 @@ All magic has a range of .5 (unless otherwise specified)
 * Rally Spectrum - Buffs 1 units atk, spd, def by 4, lasts 1 action, 3 CD
 * Rally Group Spectrum - Buffs group's atk, spd, def by 2, lasts 1 action, 6 CD
 
+**Passive Skills** - Always Active Skills, No CD
+* Healing Aura - Automatically Heals all Allies by 10% of Max Health
+* Life or Death - +3 to Atk and Spd, -3 to Def and HP
+* Fortress - +3 to Def and HP, - 3 to Atk and Spd
+* Enraged - +3 to Atk, Spd, Def, -3 HP after Combat
+* Magic Resistance - Negates 50% of all magic Attacks
+
 At Lvl 1 a mage has two spells and gains a new spell every 4 lvls
+Unit gains 1 skill of there choosing every 5 lvls
