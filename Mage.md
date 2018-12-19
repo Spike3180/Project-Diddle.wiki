@@ -26,6 +26,8 @@ All magic has a range of .5 (unless otherwise specified)
 * Group Teleport - no damage, used to escape or move quickly for group, and place you can currently see, 5 CD
 * Absolute Light - no damage, stuns enemies for 3 turns, 5 CD
 * Fly - no damage, allows 1 unit to fly for 4 turns, 6 CD
+* Protect - Negates Damage for 1 Unit, 2 CD
+* Group Protect - Negates 1/2 Damage for Group, 3 CD
 * Heal - Heals 1 unit by units atk 1 CD
 * Group Heal - Heals group by 1/4 units atk 2 CD
 * Rally Atk - Buffs 1 unit's atk by 8 2 CD
