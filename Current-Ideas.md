@@ -2,6 +2,10 @@
 
 Player
 * 3 Main Classes (Mage, Fighter, Archer)
+* Mages have Spells
+* Fighters have Skills
+* Archers have Arrows
+* Spells, Skills, Arrows all have Cooldowns (CD)
 * Three Weapon Types per Class (Heavy, Medium, Light)
 * Level (Lvl) System with a max Lvl of 20
 * 10 slot extra equipment inventory
