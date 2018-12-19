@@ -1,4 +1,4 @@
-**Mage **- Ranged magic user who uses spells to do damage and support allies
+**Mage ** - Ranged magic user who uses spells to do damage and support allies
 
 Mage has the lowest starting bases at...
 * 6 HP
