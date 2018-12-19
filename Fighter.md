@@ -3,7 +3,7 @@
 
 Fighter has high base Def and HP at...
 * 10 HP
-* 5 Atk
+* 6 Atk
 * 4 Spd
 * 8 Def
 
