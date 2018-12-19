@@ -5,7 +5,9 @@ Player
 * Mages have Spells
 * Fighters have Skills
 * Archers have Arrows
+* All Classes have Passive Skills
 * Spells, Skills, Arrows all have Cooldowns (CD)
+* Passive Skills do not have CDs
 * Three Weapon Types per Class (Heavy, Medium, Light)
 * Level (Lvl) System with a max Lvl of 20
 * 10 slot extra equipment inventory
