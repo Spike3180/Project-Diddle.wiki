@@ -2,10 +2,10 @@
 * Ranged magic user who uses spells to do damage and support allies
 
 Mage has the lowest starting bases at...
-* 6 HP
-* 4 Atk
+* 7 HP
+* 5 Atk
 * 4 Spd
-* 2 Def
+* 4 Def
 
 **Weapons**
 * Heavy Type - Tome(Book) - High Atk modifier, adds 1 to cooldown (CD) on spells
