@@ -31,3 +31,27 @@ Archers have high Atk and Spd bases at...
 * True Stance - Add 10% to hit rate
 
 Unit gains 1 skill of there choosing every 5 lvls
+
+**Longbow Ideas**
+
+**Common**
+* Quick Longbow - +4 atk, 2 range, -1 reload, 95% hit rate
+* Wooden Longbow - +6 atk, 2 range, 90% hit rate
+* Iron Longbow - +7 atk, 2 range, 80% hit rate
+* Basic Longbow - +8 atk, 2 range, 85% hit rate
+* Fine Longbow - +10 atk, 2 range, 85% hit rate
+* Strong Longbow - +12 atk, +1 reload, 80% hit rate
+* Glass Longbow - +20 atk, 2 range, 100% hit rate, 99% break chance
+
+**Rare**
+* Steel Longbow - +10 atk, 2 range. 85% hit rate
+* Silver Longbow - +14 atk, 2 range, 90% hit rate
+* English Longbow - +8 atk, 3 range, +1 reload, 85% hit rate
+* Sleek Longbow - +10 atk, 2 range, - 1 skill CD, 100% hit rate
+* Heavy Longbow - +15 atk, 2 range, +1 reload, 75% hit rate
+* Magic Longbow - +4 atk, 2 range, -1 skill CD, 90% hit rate
+
+**Legendary**
+* Chain Longbow - +10 atk, 2 range, hits all enemies, 95% hit rate, 5% break chance
+* Super Longbow - +12 atk, 3 range, 5% break chance
+* Brave Longbow - +8 atk, 2 range, attacks twice, 5% break chance
