@@ -2,10 +2,10 @@
 * Long ranged Bowmen whose arrows reach those furthest away with great haste
 
 Archers have high Atk and Spd bases at...
-7 HP
-8 Atk
-9 Spd
-4 Def
+* 7 HP
+* 8 Atk
+* 9 Spd
+* 4 Def
 
 **Weapons**
 * Heavy Type - Longbow - Medium Atk Modifier, 2 range, 1 CD
