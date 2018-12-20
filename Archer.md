@@ -39,7 +39,7 @@ Unit gains 1 skill of there choosing every 5 lvls
 * Wooden Longbow - +6 atk, 2 range, 90% hit rate
 * Iron Longbow - +7 atk, 2 range, 80% hit rate
 * Basic Longbow - +8 atk, 2 range, 85% hit rate
-* Fine Longbow - +10 atk, 2 range, 85% hit rate
+* Fine Longbow - +10 atk, 2 range, 90% hit rate
 * Strong Longbow - +12 atk, +1 reload, 80% hit rate
 * Glass Longbow - +20 atk, 2 range, 100% hit rate, 99% break chance
 
@@ -55,3 +55,29 @@ Unit gains 1 skill of there choosing every 5 lvls
 * Chain Longbow - +10 atk, 2 range, hits all enemies, 95% hit rate, 5% break chance
 * Super Longbow - +12 atk, 3 range, 5% break chance
 * Brave Longbow - +8 atk, 2 range, attacks twice, 5% break chance
+
+**Bow**
+
+**Common**
+* Quick Bow - +5 atk, 1 range, -1 reload, 95% hit rate
+* Wood Bow - +7 atk, 1 range, 90% hit rate
+* Iron Bow - +9 atk, 1 range, 80% hit rate
+* Basic Bow - +10 atk, 1 range, 85% hit rate
+* Fine Bow - +12 atk, 1 range, 90% hit rate
+* Strong Bow - +14 atk, 1 range, 80% hit rate
+* Glass Bow - +22 atk, 1 range, 100% hit rate, 100% break chance
+
+**Rare**
+* Steel Bow - +12 atk, 1 range, 85% hit rate
+* Silver Bow - +16 atk, 1 range, 90% hit rate
+* Sleek Bow - +12 atk, 1 range, -1 skill CD, 100% hit rate
+* Heavy Bow - +20 atk, 1 range, 75% hit rate
+* Sharp Bow - +14 atk, 1 range, 90% hit rate, ignore 5% of enemies def(minimum of 1 def)
+* Poison Bow - +10 atk, 1 range, 80% hit rate, poisons enemy
+
+**Legendary**
+* Angel Bow - +10 atk, 1 range, 95% hit rate, can be turn into daggers
+* Shield Bow - +14 atk, +4 def, 0-1 range, 80% hit rate
+* Ignorant Bow - +2 atk, 100% hit rate, ignores 100% of enemies def
+
+**Crossbow**
